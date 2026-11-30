@@ -1,0 +1,18 @@
+{
+    "engine": "ewasr_best_model_eWaSR_512x512_Bilineal_seed42_fp16.engine",
+    "formato": "keras_nhwc",
+    "metricas": {
+        "IoU_Obstaculo": 0.9351,
+        "IoU_Agua": 0.9732,
+        "IoU_Cielo": 0.9784,
+        "mIoU_Global": 0.9622,
+        "T_resize_ms": 1.67,
+        "T_inference_ms": 8.13,
+        "T_post_ms": 1.6,
+        "T_total_mean_ms": 11.4,
+        "T_total_std_ms": 0.47,
+        "FPS_pipeline": 87.7,
+        "latencia_promedio_ms": 8.13,
+        "FPS": 122.98
+    }
+}

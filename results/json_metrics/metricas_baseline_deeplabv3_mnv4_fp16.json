@@ -1,0 +1,18 @@
+{
+    "engine": "baseline_deeplabv3_mnv4_fp16.engine",
+    "modo_entrada": "single",
+    "metricas": {
+        "IoU_Obstaculo": 0.9277,
+        "IoU_Agua": 0.97,
+        "IoU_Cielo": 0.9773,
+        "mIoU_Global": 0.9583,
+        "T_resize_ms": 7.1,
+        "T_inference_ms": 14.86,
+        "T_post_ms": 3.51,
+        "T_total_mean_ms": 25.48,
+        "T_total_std_ms": 0.35,
+        "FPS_pipeline": 39.3,
+        "latencia_promedio_ms": 14.86,
+        "FPS": 67.29
+    }
+}

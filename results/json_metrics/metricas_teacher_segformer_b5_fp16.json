@@ -1,0 +1,18 @@
+{
+    "engine": "teacher_segformer_b5_fp16.engine",
+    "modo_entrada": "single",
+    "metricas": {
+        "IoU_Obstaculo": 0.9514,
+        "IoU_Agua": 0.9834,
+        "IoU_Cielo": 0.9773,
+        "mIoU_Global": 0.9707,
+        "T_resize_ms": 7.28,
+        "T_inference_ms": 251.67,
+        "T_post_ms": 0.48,
+        "T_total_mean_ms": 259.43,
+        "T_total_std_ms": 0.88,
+        "FPS_pipeline": 3.9,
+        "latencia_promedio_ms": 251.67,
+        "FPS": 3.97
+    }
+}

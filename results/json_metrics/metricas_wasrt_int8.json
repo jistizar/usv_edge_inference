@@ -1,0 +1,12 @@
+{
+    "modelo_base": "WaSR-T_MobileNetV4_KD",
+    "precision_tensorrt": "INT8",
+    "metricas": {
+        "IoU_Obstaculo": 0.9696,
+        "IoU_Agua": 0.9769,
+        "IoU_Cielo": 0.9879,
+        "mIoU_Global": 0.9781,
+        "latencia_promedio_ms": 24.25,
+        "FPS": 41.23
+    }
+}

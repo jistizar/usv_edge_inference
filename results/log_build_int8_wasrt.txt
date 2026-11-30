@@ -1,0 +1,24 @@
+[10/13/2026-20:49:34] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_castHelper_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+[10/13/2026-20:49:34] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_castHelper_0_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+[10/13/2026-20:56:07] [TRT] [E] [resizingAllocator.cpp::allocate::75] Error Code 1: Cuda Runtime (out of memory)
+[10/13/2026-20:56:07] [TRT] [W] Requested amount of GPU memory (268435456 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[10/13/2026-20:56:07] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 0 due to insufficient memory on requested size of 268435456 detected for tactic 0xe47e164f4a743900.
+[10/13/2026-20:56:07] [TRT] [E] [resizingAllocator.cpp::allocate::75] Error Code 1: Cuda Runtime (out of memory)
+[10/13/2026-20:56:07] [TRT] [W] Requested amount of GPU memory (268435456 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[10/13/2026-20:56:07] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 1 due to insufficient memory on requested size of 268435456 detected for tactic 0x0190806602534cfd.
+[10/13/2026-20:56:07] [TRT] [E] [resizingAllocator.cpp::allocate::75] Error Code 1: Cuda Runtime (out of memory)
+[10/13/2026-20:56:07] [TRT] [W] Requested amount of GPU memory (268435456 bytes) could not be allocated. There may not be enough free memory for allocation to succeed.
+[10/13/2026-20:56:07] [TRT] [W] UNSUPPORTED_STATE: Skipping tactic 2 due to insufficient memory on requested size of 268435456 detected for tactic 0x94119b4c514b211a.
+[10/13/2026-20:56:07] [TRT] [E] IBuilder::buildSerializedNetwork: Error Code 10: Internal Error (Could not find any implementation for node node_Conv_3537.)
+
+[==================================================]
+Iniciando calibración INT8 Dual-Input para: baseline_wasrt_mnv4.onnx
+Analizando activaciones y construyendo motor (puede tomar 15-20 minutos)...
+
+Éxito. Motor INT8 guardado en: /home/orin/usv_edge_inference/models/baseline_wasrt_mnv4_int8.engine
+
+[==================================================]
+Iniciando calibración INT8 Dual-Input para: kd_wasrt_mnv4.onnx
+Analizando activaciones y construyendo motor (puede tomar 15-20 minutos)...
+
+ERROR: La construcción del motor falló.

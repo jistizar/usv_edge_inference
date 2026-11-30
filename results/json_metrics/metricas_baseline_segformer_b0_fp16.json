@@ -1,0 +1,18 @@
+{
+    "engine": "baseline_segformer_b0_fp16.engine",
+    "modo_entrada": "single",
+    "metricas": {
+        "IoU_Obstaculo": 0.9386,
+        "IoU_Agua": 0.9773,
+        "IoU_Cielo": 0.9747,
+        "mIoU_Global": 0.9635,
+        "T_resize_ms": 7.21,
+        "T_inference_ms": 15.7,
+        "T_post_ms": 0.45,
+        "T_total_mean_ms": 23.37,
+        "T_total_std_ms": 0.49,
+        "FPS_pipeline": 42.8,
+        "latencia_promedio_ms": 15.7,
+        "FPS": 63.7
+    }
+}

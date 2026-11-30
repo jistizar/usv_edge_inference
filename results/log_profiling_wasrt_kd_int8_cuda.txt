@@ -1,0 +1,12 @@
+
+==================================================
+Inicio de Profiling Acelerado por CUDA - Jetson Orin Nano
+Evaluando Modelo: ../models/kd_wasrt_mnv4_int8.engine
+==================================================
+
+=== Resultados del Profiling ===
+T_resize_gpu  -> Media: 2.17342 ms | P95: 2.23499 ms
+T_inference   -> Media: 21.8702 ms | P95: 21.9307 ms
+T_argmax_gpu  -> Media: 0.252749 ms | P95: 0.275882 ms
+T_total       -> Media: 24.2964 ms | P95: 24.394 ms
+================================

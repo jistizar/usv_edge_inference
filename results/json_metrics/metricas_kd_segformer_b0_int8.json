@@ -1,0 +1,18 @@
+{
+    "engine": "kd_segformer_b0_int8.engine",
+    "modo_entrada": "single",
+    "metricas": {
+        "IoU_Obstaculo": 0.9358,
+        "IoU_Agua": 0.9756,
+        "IoU_Cielo": 0.9744,
+        "mIoU_Global": 0.962,
+        "T_resize_ms": 7.19,
+        "T_inference_ms": 14.69,
+        "T_post_ms": 0.46,
+        "T_total_mean_ms": 22.35,
+        "T_total_std_ms": 0.48,
+        "FPS_pipeline": 44.8,
+        "latencia_promedio_ms": 14.69,
+        "FPS": 68.05
+    }
+}

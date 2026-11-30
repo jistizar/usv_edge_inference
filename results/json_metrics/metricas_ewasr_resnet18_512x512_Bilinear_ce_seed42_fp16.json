@@ -1,0 +1,18 @@
+{
+    "engine": "ewasr_resnet18_512x512_Bilinear_ce_seed42_fp16.engine",
+    "modo_entrada": "single",
+    "metricas": {
+        "IoU_Obstaculo": 0.9408,
+        "IoU_Agua": 0.9755,
+        "IoU_Cielo": 0.976,
+        "mIoU_Global": 0.9641,
+        "T_resize_ms": 7.23,
+        "T_inference_ms": 14.53,
+        "T_post_ms": 3.55,
+        "T_total_mean_ms": 25.3,
+        "T_total_std_ms": 0.56,
+        "FPS_pipeline": 39.5,
+        "latencia_promedio_ms": 14.53,
+        "FPS": 68.83
+    }
+}

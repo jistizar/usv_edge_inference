@@ -1,0 +1,18 @@
+{
+    "engine": "kd_segformer_b0_fp16.engine",
+    "modo_entrada": "single",
+    "metricas": {
+        "IoU_Obstaculo": 0.9376,
+        "IoU_Agua": 0.9764,
+        "IoU_Cielo": 0.9753,
+        "mIoU_Global": 0.9631,
+        "T_resize_ms": 7.21,
+        "T_inference_ms": 15.76,
+        "T_post_ms": 0.45,
+        "T_total_mean_ms": 23.42,
+        "T_total_std_ms": 0.48,
+        "FPS_pipeline": 42.7,
+        "latencia_promedio_ms": 15.76,
+        "FPS": 63.46
+    }
+}

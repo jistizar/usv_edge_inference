@@ -1,0 +1,18 @@
+{
+    "engine": "kd_wasrt_mnv4_fp16.engine",
+    "modo_entrada": "dual",
+    "metricas": {
+        "IoU_Obstaculo": 0.9499,
+        "IoU_Agua": 0.9807,
+        "IoU_Cielo": 0.9802,
+        "mIoU_Global": 0.9703,
+        "T_resize_ms": 15.46,
+        "T_inference_ms": 40.96,
+        "T_post_ms": 3.6,
+        "T_total_mean_ms": 60.02,
+        "T_total_std_ms": 1.08,
+        "FPS_pipeline": 16.7,
+        "latencia_promedio_ms": 40.96,
+        "FPS": 24.41
+    }
+}

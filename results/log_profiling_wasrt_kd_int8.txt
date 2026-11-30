@@ -1,0 +1,12 @@
+
+==================================================
+Inicio de Profiling en Lote - Jetson Orin Nano
+Evaluando Modelo: ../models/kd_wasrt_mnv4_int8.engine
+==================================================
+
+=== Resultados del Profiling ===
+T_resize    -> Media: 9.15072 ms | Std (sigma): 0.567604 ms | P95: 9.88468 ms
+T_inference -> Media: 24.7776 ms | Std (sigma): 0.0613249 ms | P95: 24.8712 ms
+T_post      -> Media: 5.78347 ms | Std (sigma): 0.0486869 ms | P95: 5.85353 ms
+T_total     -> Media: 39.7118 ms | Std (sigma): 0.589103 ms | P95: 40.4852 ms
+================================

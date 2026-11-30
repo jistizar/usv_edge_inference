@@ -1,0 +1,18 @@
+{
+    "engine": "kd_bisenetv2_a70_t20_fp16.engine",
+    "modo_entrada": "single",
+    "metricas": {
+        "IoU_Obstaculo": 0.8924,
+        "IoU_Agua": 0.9524,
+        "IoU_Cielo": 0.9605,
+        "mIoU_Global": 0.9351,
+        "T_resize_ms": 7.29,
+        "T_inference_ms": 5.3,
+        "T_post_ms": 3.54,
+        "T_total_mean_ms": 16.13,
+        "T_total_std_ms": 0.62,
+        "FPS_pipeline": 62.0,
+        "latencia_promedio_ms": 5.3,
+        "FPS": 188.6
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "engine": "baseline_wasrt_mnv4_int8.engine",
+    "modo_entrada": "dual",
+    "metricas": {
+        "IoU_Obstaculo": 0.9417,
+        "IoU_Agua": 0.9765,
+        "IoU_Cielo": 0.9747,
+        "mIoU_Global": 0.9643,
+        "T_resize_ms": 15.41,
+        "T_inference_ms": 22.12,
+        "T_post_ms": 3.53,
+        "T_total_mean_ms": 41.06,
+        "T_total_std_ms": 1.02,
+        "FPS_pipeline": 24.4,
+        "latencia_promedio_ms": 22.12,
+        "FPS": 45.21
+    }
+}
